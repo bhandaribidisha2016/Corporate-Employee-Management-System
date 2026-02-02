@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reports - Corporate Employee Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .report-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .report-btn {
+            background: #17a2b8;
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s, transform 0.2s;
+        }
+        .report-btn:hover {
+            background: #117a8b;
+            transform: translateY(-3px);
+        }
+        .report-btn i {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+<h1>Reports</h1>
+<div class="report-buttons">
+    <button class="report-btn"><i class="fas fa-file-invoice-dollar"></i> Salary Report</button>
+    <button class="report-btn"><i class="fas fa-calendar-alt"></i> Attendance Report</button>
+    <button class="report-btn"><i class="fas fa-user-check"></i> Employee Performance</button>
+    <button class="report-btn"><i class="fas fa-chart-line"></i> Department Stats</button>
+</div>
+</body>
+</html>

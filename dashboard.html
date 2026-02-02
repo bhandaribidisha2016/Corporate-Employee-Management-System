@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - Corporate Employee Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card i {
+            font-size: 36px;
+            color: #2575fc;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            margin: 10px 0 5px 0;
+            color: #2575fc;
+        }
+        .card p {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+<h1>Dashboard</h1>
+<div class="cards">
+    <div class="card">
+        <i class="fas fa-users"></i>
+        <h3>Total Employees</h3>
+        <p>50</p>
+    </div>
+    <div class="card">
+        <i class="fas fa-building"></i>
+        <h3>Departments</h3>
+        <p>5</p>
+    </div>
+    <div class="card">
+        <i class="fas fa-calendar-check"></i>
+        <h3>Attendance</h3>
+        <p>90%</p>
+    </div>
+    <div class="card">
+        <i class="fas fa-dollar-sign"></i>
+        <h3>Payroll</h3>
+        <p>$120k</p>
+    </div>
+</div>
+</body>
+</html>
